@@ -1,6 +1,6 @@
 # Hi, I'm Prafful Mehrotra 👋
 
-Senior Software Engineer at **LinkedIn** (previously Staff Software Engineer at **Broadcom / VMware Cloud Foundation**), based in Sunnyvale, CA.
+Senior Software Engineer at **LinkedIn** (previously Staff Software Engineer at **Broadcom / VMware Cloud Foundation**), based in Redmond, WA.
 
 I design and operate large-scale infrastructure and developer platforms — currently owning LinkedIn's **CI/CD Compute Platform (CaaS)** on Kubernetes (AKS), supporting **1.5M+ daily build jobs** across CPU and GPU workloads for both human developers and AI coding agents.
 
